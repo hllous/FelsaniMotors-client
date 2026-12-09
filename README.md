@@ -21,7 +21,7 @@ React 19, Vite, Redux Toolkit, React Router, Tailwind CSS, Axios.
 
 ## Cómo ejecutarlo
 
-Requiere Node.js 18+ y el [backend](https://github.com/hllous/FelsaniMotors) corriendo en `http://localhost:4002`.
+Requiere Node.js 20.19+ y el [backend](https://github.com/hllous/FelsaniMotors) corriendo en `http://localhost:4002`.
 
 ```bash
 npm install
